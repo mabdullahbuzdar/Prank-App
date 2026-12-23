@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio
+.idea/
+local.properties
+
+# Signing keys - NEVER upload
+keystore/
+*.jks
+*.keystore
+
+# APK and release files
+*.apk
+*.aab
+app/release/
